@@ -1,0 +1,24 @@
+names:
+- agung
+- chimes
+- dabakan
+- djembe
+- dlesung
+- gabbang
+- gangsa
+- gimbal
+- kalatong
+- kulintang
+- palendag
+- wooden chimes
+nc: 12
+path: /content/musical_instrument_dataset_yolo
+roboflow:
+  license: CC BY 4.0
+  project: thesis-kv1of
+  url: https://universe.roboflow.com/thesis-qqm5a/thesis-kv1of/dataset/9
+  version: 9
+  workspace: thesis-qqm5a
+test: test/images
+train: train/images
+val: valid/images
